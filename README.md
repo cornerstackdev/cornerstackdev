@@ -1,16 +1,33 @@
-## Hi there 👋
+<!-- Create a PUBLIC repo named exactly: cornerstackdev  (same as username). Add this as README.md -->
 
-<!--
-**cornerstackdev/cornerstackdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+Cornerstack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Production-ready foundations for .NET and Angular developers.
+
+Clean Architecture starter kits and practical AI-assisted dev workflows,
+built by a working software architect.
+
+Store · Website (soon)
+
+</div>
+
+What I build
+
+• .NET + Angular starter kits: Clean Architecture / DDD solution templates with auth, logging, testing and CI already wired.
+• AI dev workflow playbooks: prompts, rules and checklists for using Claude, Copilot and Cursor on real codebases.
+• Free samples (below) so you can judge the quality before you buy.
+
+Open source
+
+Repo	What it is
+coming soon	clean-architecture-dotnet-sample, free slice of the starter kit
+coming soon	ai-dev-workflow-templates, free prompts and rules starter pack
+
+About
+
+Maintained by Amr Essam, Software Architect and Senior Engineer (C#/.NET, Angular, SQL Server/PostgreSQL, Azure).
+Questions or feedback: open a Discussion on any repo.
+
+<!-- Stack: .NET · ASP.NET Core · Angular · TypeScript · SQL Server · PostgreSQL · Azure -->
